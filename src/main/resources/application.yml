@@ -1,0 +1,39 @@
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  application:
+    name: hotel-reservation
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/hotel}
+    username: ${DB_USER:hotel}
+    password: ${DB_PASSWORD}
+    hikari:
+      connection-init-sql: SET lock_timeout = '5s'
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    ttl: ${JWT_TTL:PT1H}
+  cors-origins: ${CORS_ORIGINS:http://localhost:4200}
+  bootstrap:
+    enabled: ${BOOTSTRAP_ENABLED:false}
+    direction-email: ${BOOTSTRAP_DIRECTION_EMAIL:}
+    direction-password: ${BOOTSTRAP_DIRECTION_PASSWORD:}
+    reception-email: ${BOOTSTRAP_RECEPTION_EMAIL:}
+    reception-password: ${BOOTSTRAP_RECEPTION_PASSWORD:}
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

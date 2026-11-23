@@ -1,0 +1,108 @@
+{
+  "datasetDate" : "2026-11-16",
+  "verifiedDate" : "2026-11-16",
+  "before" : {
+    "clients" : 0,
+    "chambres" : 0,
+    "reservations" : 0,
+    "maintenances" : 0,
+    "utilisateurs" : 2
+  },
+  "after" : {
+    "clients" : 10,
+    "chambres" : 12,
+    "reservations" : 18,
+    "maintenances" : 1,
+    "utilisateurs" : 2
+  },
+  "secondRunUnchanged" : true,
+  "today" : {
+    "date" : "2026-11-16",
+    "totalChambres" : 12,
+    "chambresDisponibles" : 8,
+    "chambresOccupees" : 3,
+    "chambresMaintenance" : 1,
+    "totalClients" : 10,
+    "totalReservations" : 18,
+    "reservationsConfirmees" : 15,
+    "reservationsAnnulees" : 3,
+    "reservationsRefusees" : 0,
+    "tauxOccupation" : 27.27
+  },
+  "availableExample" : [ {
+    "idChambre" : 2,
+    "numero" : "PA-102",
+    "type" : "SIMPLE",
+    "prix" : 70.00,
+    "etat" : "DISPONIBLE"
+  } ],
+  "currentStays" : [ {
+    "idReservation" : 12,
+    "dateArrivee" : "2026-11-14",
+    "dateDepart" : "2026-11-18",
+    "statut" : "CONFIRMEE",
+    "client" : {
+      "idClient" : 2,
+      "nom" : "Benali",
+      "prenom" : "Karim",
+      "telephone" : "+229 01 96 10 00 02",
+      "email" : "demo.karim.benali@palais-ambre.example"
+    },
+    "chambre" : {
+      "idChambre" : 1,
+      "numero" : "PA-101",
+      "type" : "SIMPLE",
+      "prix" : 65.00,
+      "etat" : "OCCUPEE"
+    },
+    "nombreNuits" : 4,
+    "prixNuit" : 65.00,
+    "montant" : 260.00
+  }, {
+    "idReservation" : 13,
+    "dateArrivee" : "2026-11-15",
+    "dateDepart" : "2026-11-20",
+    "statut" : "CONFIRMEE",
+    "client" : {
+      "idClient" : 3,
+      "nom" : "Martin",
+      "prenom" : "Claire",
+      "telephone" : "+229 01 96 10 00 03",
+      "email" : "demo.claire.martin@palais-ambre.example"
+    },
+    "chambre" : {
+      "idChambre" : 6,
+      "numero" : "PA-202",
+      "type" : "DOUBLE",
+      "prix" : 120.00,
+      "etat" : "OCCUPEE"
+    },
+    "nombreNuits" : 5,
+    "prixNuit" : 120.00,
+    "montant" : 600.00
+  }, {
+    "idReservation" : 14,
+    "dateArrivee" : "2026-11-16",
+    "dateDepart" : "2026-11-19",
+    "statut" : "CONFIRMEE",
+    "client" : {
+      "idClient" : 4,
+      "nom" : "Mensah",
+      "prenom" : "Koffi",
+      "telephone" : "+229 01 96 10 00 04",
+      "email" : "demo.koffi.mensah@palais-ambre.example"
+    },
+    "chambre" : {
+      "idChambre" : 10,
+      "numero" : "PA-301",
+      "type" : "SUITE",
+      "prix" : 210.00,
+      "etat" : "OCCUPEE"
+    },
+    "nombreNuits" : 3,
+    "prixNuit" : 210.00,
+    "montant" : 630.00
+  } ],
+  "octoberOccupation" : 6.72,
+  "novemberOccupation" : 8.70
+}

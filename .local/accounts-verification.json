@@ -1,0 +1,23 @@
+﻿{
+    "port":  8081,
+    "accounts":  [
+                     {
+                         "email":  "direction@palais-ambre.local",
+                         "role":  "DIRECTION",
+                         "loginHttp":  200,
+                         "profileHttp":  200,
+                         "protectedRoute":  "/api/statistiques/kpi",
+                         "protectedHttp":  200
+                     },
+                     {
+                         "email":  "reception@palais-ambre.local",
+                         "role":  "RECEPTIONNISTE",
+                         "loginHttp":  200,
+                         "profileHttp":  200,
+                         "protectedRoute":  "/api/clients?size=1",
+                         "protectedHttp":  200
+                     }
+                 ],
+    "bootstrapDisabled":  true,
+    "state":  "verified"
+}

@@ -1,0 +1,2111 @@
+{
+  "tool": "TypeScript compiler AST 5.7.3",
+  "definition": "1 + if/loops/case/catch/ternary/&&/||/??; nested functions excluded; includes JSX short circuits",
+  "files": 30,
+  "functions": [
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 9,
+      "end": 9,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 10,
+      "end": 10,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 11,
+      "end": 11,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 12,
+      "end": 12,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 13,
+      "end": 13,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 14,
+      "end": 14,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 15,
+      "end": 15,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 16,
+      "end": 16,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "Home",
+      "start": 17,
+      "end": 25,
+      "physicalLines": 9,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "ErrorPage",
+      "start": 26,
+      "end": 40,
+      "physicalLines": 15,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "<callback>",
+      "start": 37,
+      "end": 37,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/App.tsx",
+      "name": "App",
+      "start": 41,
+      "end": 89,
+      "physicalLines": 49,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/RoomCard.tsx",
+      "name": "RoomCard",
+      "start": 10,
+      "end": 98,
+      "physicalLines": 89,
+      "syntacticComplexity": 5
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Button",
+      "start": 28,
+      "end": 49,
+      "physicalLines": 22,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Badge",
+      "start": 50,
+      "end": 57,
+      "physicalLines": 8,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "PageHeading",
+      "start": 58,
+      "end": 79,
+      "physicalLines": 22,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Field",
+      "start": 80,
+      "end": 128,
+      "physicalLines": 49,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "bindControl",
+      "start": 93,
+      "end": 112,
+      "physicalLines": 20,
+      "syntacticComplexity": 7
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "InlineError",
+      "start": 129,
+      "end": 136,
+      "physicalLines": 8,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "ErrorState",
+      "start": 137,
+      "end": 151,
+      "physicalLines": 15,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "EmptyState",
+      "start": 152,
+      "end": 171,
+      "physicalLines": 20,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Skeleton",
+      "start": 172,
+      "end": 184,
+      "physicalLines": 13,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 179,
+      "end": 181,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Pagination",
+      "start": 185,
+      "end": 224,
+      "physicalLines": 40,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 206,
+      "end": 206,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 217,
+      "end": 217,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Modal",
+      "start": 225,
+      "end": 309,
+      "physicalLines": 85,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 242,
+      "end": 272,
+      "physicalLines": 31,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "onKey",
+      "start": 248,
+      "end": 265,
+      "physicalLines": 18,
+      "syntacticComplexity": 8
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 267,
+      "end": 271,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 280,
+      "end": 282,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Confirm",
+      "start": 310,
+      "end": 351,
+      "physicalLines": 42,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "<callback>",
+      "start": 330,
+      "end": 332,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "Metric",
+      "start": 352,
+      "end": 387,
+      "physicalLines": 36,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/common/UI.tsx",
+      "name": "TextLink",
+      "start": 388,
+      "end": 395,
+      "physicalLines": 8,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "Brand",
+      "start": 33,
+      "end": 47,
+      "physicalLines": 15,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "AppLayout",
+      "start": 48,
+      "end": 176,
+      "physicalLines": 129,
+      "syntacticComplexity": 8
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 56,
+      "end": 56,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 66,
+      "end": 66,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 77,
+      "end": 77,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 88,
+      "end": 99,
+      "physicalLines": 12,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 93,
+      "end": 93,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 94,
+      "end": 94,
+      "physicalLines": 1,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 114,
+      "end": 117,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/layout/AppLayout.tsx",
+      "name": "<callback>",
+      "start": 133,
+      "end": 133,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "ReservationForm",
+      "start": 16,
+      "end": 348,
+      "physicalLines": 333,
+      "syntacticComplexity": 39
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 63,
+      "end": 64,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 71,
+      "end": 84,
+      "physicalLines": 14,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 92,
+      "end": 98,
+      "physicalLines": 7,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 95,
+      "end": 95,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "changeDates",
+      "start": 104,
+      "end": 110,
+      "physicalLines": 7,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 120,
+      "end": 122,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 126,
+      "end": 144,
+      "physicalLines": 19,
+      "syntacticComplexity": 5
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 156,
+      "end": 159,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 166,
+      "end": 169,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 168,
+      "end": 168,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 177,
+      "end": 177,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 182,
+      "end": 186,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 203,
+      "end": 203,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 203,
+      "end": 203,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 214,
+      "end": 214,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 214,
+      "end": 214,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 255,
+      "end": 255,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 261,
+      "end": 265,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 291,
+      "end": 291,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 291,
+      "end": 291,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 302,
+      "end": 302,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationForm.tsx",
+      "name": "<callback>",
+      "start": 302,
+      "end": 302,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationTable.tsx",
+      "name": "ReservationTable",
+      "start": 5,
+      "end": 103,
+      "physicalLines": 99,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationTable.tsx",
+      "name": "<callback>",
+      "start": 38,
+      "end": 98,
+      "physicalLines": 61,
+      "syntacticComplexity": 6
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationTable.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 73,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationTable.tsx",
+      "name": "<callback>",
+      "start": 81,
+      "end": 81,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/reservations/ReservationTable.tsx",
+      "name": "<callback>",
+      "start": 90,
+      "end": 90,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "shortDate",
+      "start": 28,
+      "end": 28,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "OccupationCharts",
+      "start": 29,
+      "end": 219,
+      "physicalLines": 191,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 31,
+      "end": 34,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 35,
+      "end": 38,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 39,
+      "end": 39,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 73,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 78,
+      "end": 78,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 113,
+      "end": 115,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 154,
+      "end": 154,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/OccupationCharts.tsx",
+      "name": "<callback>",
+      "start": 202,
+      "end": 202,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "PeriodFilter",
+      "start": 7,
+      "end": 91,
+      "physicalLines": 85,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 37,
+      "end": 55,
+      "physicalLines": 19,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 47,
+      "end": 51,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 58,
+      "end": 66,
+      "physicalLines": 9,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 73,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 73,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 81,
+      "end": 81,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/components/statistics/PeriodFilter.tsx",
+      "name": "<callback>",
+      "start": 81,
+      "end": 81,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "AuthProvider",
+      "start": 21,
+      "end": 69,
+      "physicalLines": 49,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "<callback>",
+      "start": 24,
+      "end": 28,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "<callback>",
+      "start": 29,
+      "end": 39,
+      "physicalLines": 11,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "expire",
+      "start": 30,
+      "end": 33,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "<callback>",
+      "start": 35,
+      "end": 38,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "login",
+      "start": 40,
+      "end": 58,
+      "physicalLines": 19,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "<callback>",
+      "start": 50,
+      "end": 50,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "logout",
+      "start": 59,
+      "end": 67,
+      "physicalLines": 9,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/contexts/AuthContext.tsx",
+      "name": "useAuth",
+      "start": 70,
+      "end": 74,
+      "physicalLines": 5,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "useResource",
+      "start": 5,
+      "end": 28,
+      "physicalLines": 24,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 10,
+      "end": 10,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 10,
+      "end": 10,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 11,
+      "end": 26,
+      "physicalLines": 16,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 16,
+      "end": 18,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 19,
+      "end": 21,
+      "physicalLines": 3,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 22,
+      "end": 24,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 25,
+      "end": 25,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "useDebounce",
+      "start": 29,
+      "end": 36,
+      "physicalLines": 8,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 31,
+      "end": 34,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 32,
+      "end": 32,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "<callback>",
+      "start": 33,
+      "end": 33,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/hooks/useResource.ts",
+      "name": "useLatest",
+      "start": 37,
+      "end": 41,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "name": "getDerivedStateFromError",
+      "start": 7,
+      "end": 9,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "name": "componentDidCatch",
+      "start": 10,
+      "end": 12,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "name": "render",
+      "start": 13,
+      "end": 25,
+      "physicalLines": 13,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "name": "<callback>",
+      "start": 18,
+      "end": 18,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "LoginPage",
+      "start": 14,
+      "end": 189,
+      "physicalLines": 176,
+      "syntacticComplexity": 14
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 15,
+      "end": 15,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 16,
+      "end": 21,
+      "physicalLines": 6,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "change",
+      "start": 18,
+      "end": 18,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 20,
+      "end": 20,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 51,
+      "end": 51,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 89,
+      "end": 89,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 89,
+      "end": 89,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 126,
+      "end": 136,
+      "physicalLines": 11,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 165,
+      "end": 165,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/auth/LoginPage.tsx",
+      "name": "<callback>",
+      "start": 165,
+      "end": 165,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/DashboardPage.tsx",
+      "name": "DirectionDashboard",
+      "start": 19,
+      "end": 156,
+      "physicalLines": 138,
+      "syntacticComplexity": 8
+    },
+    {
+      "file": "frontend/src/pages/direction/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 27,
+      "end": 33,
+      "physicalLines": 7,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "ReportsPage",
+      "start": 18,
+      "end": 224,
+      "physicalLines": 207,
+      "syntacticComplexity": 8
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 21,
+      "end": 21,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 35,
+      "end": 58,
+      "physicalLines": 24,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 48,
+      "end": 55,
+      "physicalLines": 8,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 66,
+      "end": 66,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 158,
+      "end": 174,
+      "physicalLines": 17,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/direction/ReportsPage.tsx",
+      "name": "<callback>",
+      "start": 199,
+      "end": 210,
+      "physicalLines": 12,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "AvailabilityPage",
+      "start": 21,
+      "end": 146,
+      "physicalLines": 126,
+      "syntacticComplexity": 6
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 32,
+      "end": 32,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 53,
+      "end": 64,
+      "physicalLines": 12,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 74,
+      "end": 74,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 74,
+      "end": 74,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 82,
+      "end": 82,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 82,
+      "end": 82,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 114,
+      "end": 121,
+      "physicalLines": 8,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 119,
+      "end": 119,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 137,
+      "end": 137,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/AvailabilityPage.tsx",
+      "name": "<callback>",
+      "start": 138,
+      "end": 141,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "ClientForm",
+      "start": 24,
+      "end": 106,
+      "physicalLines": 83,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 48,
+      "end": 50,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 54,
+      "end": 66,
+      "physicalLines": 13,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "ClientsPage",
+      "start": 107,
+      "end": 337,
+      "physicalLines": 231,
+      "syntacticComplexity": 11
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 114,
+      "end": 117,
+      "physicalLines": 4,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "detail",
+      "start": 126,
+      "end": 132,
+      "physicalLines": 7,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 140,
+      "end": 140,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 154,
+      "end": 157,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 163,
+      "end": 166,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 190,
+      "end": 252,
+      "physicalLines": 63,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 228,
+      "end": 228,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 235,
+      "end": 235,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 242,
+      "end": 245,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 268,
+      "end": 268,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 280,
+      "end": 280,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 281,
+      "end": 284,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 288,
+      "end": 288,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 304,
+      "end": 304,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 317,
+      "end": 317,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ClientsPage.tsx",
+      "name": "<callback>",
+      "start": 318,
+      "end": 332,
+      "physicalLines": 15,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "DashboardPage",
+      "start": 30,
+      "end": 227,
+      "physicalLines": 198,
+      "syntacticComplexity": 6
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 35,
+      "end": 61,
+      "physicalLines": 27,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 73,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 89,
+      "end": 89,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 158,
+      "end": 158,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 166,
+      "end": 166,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 175,
+      "end": 175,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 188,
+      "end": 188,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 194,
+      "end": 212,
+      "physicalLines": 19,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/DashboardPage.tsx",
+      "name": "<callback>",
+      "start": 198,
+      "end": 198,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "ReservationsPage",
+      "start": 26,
+      "end": 271,
+      "physicalLines": 246,
+      "syntacticComplexity": 12
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 37,
+      "end": 41,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 59,
+      "end": 59,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 73,
+      "end": 76,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 82,
+      "end": 85,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 95,
+      "end": 108,
+      "physicalLines": 14,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 114,
+      "end": 114,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 114,
+      "end": 114,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 121,
+      "end": 121,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 121,
+      "end": 121,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 131,
+      "end": 136,
+      "physicalLines": 6,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 155,
+      "end": 161,
+      "physicalLines": 7,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 163,
+      "end": 166,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 175,
+      "end": 175,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 186,
+      "end": 186,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 187,
+      "end": 190,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 196,
+      "end": 196,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 239,
+      "end": 239,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 252,
+      "end": 252,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/ReservationsPage.tsx",
+      "name": "<callback>",
+      "start": 253,
+      "end": 266,
+      "physicalLines": 14,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "RoomForm",
+      "start": 26,
+      "end": 117,
+      "physicalLines": 92,
+      "syntacticComplexity": 5
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 55,
+      "end": 57,
+      "physicalLines": 3,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 61,
+      "end": 71,
+      "physicalLines": 11,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "RoomsPage",
+      "start": 118,
+      "end": 305,
+      "physicalLines": 188,
+      "syntacticComplexity": 9
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 126,
+      "end": 130,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 146,
+      "end": 146,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 159,
+      "end": 162,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 169,
+      "end": 172,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 182,
+      "end": 185,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 207,
+      "end": 225,
+      "physicalLines": 19,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 212,
+      "end": 212,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 213,
+      "end": 219,
+      "physicalLines": 7,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 220,
+      "end": 223,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 240,
+      "end": 240,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 241,
+      "end": 244,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 248,
+      "end": 248,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 272,
+      "end": 272,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 285,
+      "end": 285,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/pages/receptionist/RoomsPage.tsx",
+      "name": "<callback>",
+      "start": 286,
+      "end": 300,
+      "physicalLines": 15,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/routes/ProtectedRoute.tsx",
+      "name": "ProtectedRoute",
+      "start": 4,
+      "end": 9,
+      "physicalLines": 6,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "setAccessToken",
+      "start": 5,
+      "end": 7,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "serializeParams",
+      "start": 8,
+      "end": 15,
+      "physicalLines": 8,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "<callback>",
+      "start": 10,
+      "end": 13,
+      "physicalLines": 4,
+      "syntacticComplexity": 5
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "<callback>",
+      "start": 12,
+      "end": 12,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "<callback>",
+      "start": 22,
+      "end": 25,
+      "physicalLines": 4,
+      "syntacticComplexity": 3
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "<callback>",
+      "start": 27,
+      "end": 27,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "<callback>",
+      "start": 28,
+      "end": 37,
+      "physicalLines": 10,
+      "syntacticComplexity": 6
+    },
+    {
+      "file": "frontend/src/services/api.ts",
+      "name": "errorMessage",
+      "start": 39,
+      "end": 50,
+      "physicalLines": 12,
+      "syntacticComplexity": 6
+    },
+    {
+      "file": "frontend/src/services/authService.ts",
+      "name": "<callback>",
+      "start": 4,
+      "end": 5,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/authService.ts",
+      "name": "<callback>",
+      "start": 6,
+      "end": 6,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/authService.ts",
+      "name": "<callback>",
+      "start": 7,
+      "end": 9,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "payload",
+      "start": 3,
+      "end": 8,
+      "physicalLines": 6,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 10,
+      "end": 11,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 12,
+      "end": 18,
+      "physicalLines": 7,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 19,
+      "end": 19,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 20,
+      "end": 20,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 21,
+      "end": 22,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/chambreService.ts",
+      "name": "<callback>",
+      "start": 23,
+      "end": 25,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 4,
+      "end": 5,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 6,
+      "end": 8,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 9,
+      "end": 9,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 10,
+      "end": 18,
+      "physicalLines": 9,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 19,
+      "end": 27,
+      "physicalLines": 9,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/clientService.ts",
+      "name": "<callback>",
+      "start": 28,
+      "end": 30,
+      "physicalLines": 3,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reportService.ts",
+      "name": "<callback>",
+      "start": 4,
+      "end": 5,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "payload",
+      "start": 3,
+      "end": 9,
+      "physicalLines": 7,
+      "syntacticComplexity": 2
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "<callback>",
+      "start": 11,
+      "end": 12,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "<callback>",
+      "start": 13,
+      "end": 13,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "<callback>",
+      "start": 14,
+      "end": 15,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "<callback>",
+      "start": 16,
+      "end": 17,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/reservationService.ts",
+      "name": "<callback>",
+      "start": 18,
+      "end": 19,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/statisticsService.ts",
+      "name": "<callback>",
+      "start": 4,
+      "end": 5,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/statisticsService.ts",
+      "name": "<callback>",
+      "start": 6,
+      "end": 7,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/services/statisticsService.ts",
+      "name": "<callback>",
+      "start": 8,
+      "end": 9,
+      "physicalLines": 2,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "money",
+      "start": 2,
+      "end": 5,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "dateLabel",
+      "start": 6,
+      "end": 12,
+      "physicalLines": 7,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "today",
+      "start": 13,
+      "end": 13,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "addDays",
+      "start": 14,
+      "end": 18,
+      "physicalLines": 5,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "monthPeriod",
+      "start": 19,
+      "end": 22,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "exportCsv",
+      "start": 34,
+      "end": 55,
+      "physicalLines": 22,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "<callback>",
+      "start": 38,
+      "end": 46,
+      "physicalLines": 9,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/utils/format.ts",
+      "name": "<callback>",
+      "start": 41,
+      "end": 44,
+      "physicalLines": 4,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/validations/index.ts",
+      "name": "<callback>",
+      "start": 22,
+      "end": 22,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    },
+    {
+      "file": "frontend/src/validations/index.ts",
+      "name": "validPeriod",
+      "start": 25,
+      "end": 32,
+      "physicalLines": 8,
+      "syntacticComplexity": 4
+    },
+    {
+      "file": "frontend/src/validations/index.ts",
+      "name": "<callback>",
+      "start": 41,
+      "end": 41,
+      "physicalLines": 1,
+      "syntacticComplexity": 1
+    }
+  ]
+}

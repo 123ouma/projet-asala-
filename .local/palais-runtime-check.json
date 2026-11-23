@@ -1,0 +1,8 @@
+﻿{
+    "BackendRunning":  true,
+    "Pid":  21512,
+    "Port":  8081,
+    "SwaggerHttp":  200,
+    "OpenApiTitle":  "Palais d’Ambre",
+    "PostgreSqlService":  "Running"
+}
